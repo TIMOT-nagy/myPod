@@ -2,12 +2,19 @@
 
 # myPod
 
+[![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=for-the-badge)](https://github.com/TIMOT-nagy/myPod/pulls)
+
+*A classic Click Wheel music player experience for Android.*
+
+<br />
+
 <p align="center">
   <img src="screenshots/IMG_2068.JPG" height="350" alt="Album Art View" />
   <img src="screenshots/IMG_2070.JPG" height="350" alt="Audio Setup View" />
 </p>
-
-*A classic Click Wheel music player experience for Android.*
 
 ---
 
@@ -65,13 +72,15 @@
 ### Settings & Themes
 
 <p align="center">
-  <img src="screenshots/Screenshot_20260825_140345_myPod.jpg" width="30%" alt="Settings Panel" />
+  <img src="screenshots/Screenshot_20260825_140436_myPod.jpg" width="30%" alt="Settings Panel" />
   <img src="screenshots/Screenshot_20260825_140436_myPod.jpg" width="30%" alt="Theme Customization" />
   <img src="screenshots/Screenshot_20260825_140450_myPod.jpg" width="30%" alt="Accent Picker" />
 </p>
 
+---
 
-### Building & Installation
+## Building & Installation
+
 1. Clone the repository:
    ```bash
    git clone [https://github.com/TIMOT-nagy/myPod.git](https://github.com/TIMOT-nagy/myPod.git)
