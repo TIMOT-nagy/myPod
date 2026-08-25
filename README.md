@@ -72,7 +72,6 @@
 ### Settings & Themes
 
 <p align="center">
-  <img src="screenshots/Screenshot_20260825_140436_myPod.jpg" width="30%" alt="Settings Panel" />
   <img src="screenshots/Screenshot_20260825_140436_myPod.jpg" width="30%" alt="Theme Customization" />
   <img src="screenshots/Screenshot_20260825_140450_myPod.jpg" width="30%" alt="Accent Picker" />
 </p>
