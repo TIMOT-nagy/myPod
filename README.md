@@ -31,7 +31,7 @@
 ### Application Interface
 
 <p align="center">
-  <img src="screenshots/Screenshot_20260824_215003_OG%20mp3Player%2B.jpg" width="30%" alt="Tracklist" />
+  <img src="screenshots/Screenshot_20260825_140204_myPod.jpg" width="30%" alt="Tracklist" />
   <img src="screenshots/Screenshot_20260825_140329_myPod.jpg" width="30%" alt="Now Playing" />
 </p>
 
